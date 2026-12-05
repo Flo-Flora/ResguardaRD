@@ -1,0 +1,6 @@
+{
+  "name": "ResguardaRD",
+  "description": "Plan de emergencia familiar ante sismos e incendios para República Dominicana: protocolos, roles, mochila 72h, croquis interactivo, impresión y directorio 9-1-1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ResguardaRD</string>
+    <string name="app_subtitle">Plan Familiar · RD</string>
+    <string name="action_call_911">9-1-1</string>
+    <string name="cd_call_911">Llamar directamente al 9-1-1</string>
+    <string name="action_print_plan">Imprimir</string>
+    <string name="cd_print_plan">Imprimir plan familiar de emergencia</string>
+    <string name="nav_plan">Plan</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_directory">Directorio</string>
+    <string name="cd_app_emblem">Emblema de ResguardaRD</string>
+</resources>
